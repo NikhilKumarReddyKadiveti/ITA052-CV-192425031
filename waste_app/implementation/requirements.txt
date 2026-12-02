@@ -1,0 +1,9 @@
+streamlit>=1.42
+onnxruntime>=1.17
+numpy>=1.26
+pandas>=2.0
+pillow>=10.0
+plotly>=5.20
+paho-mqtt>=1.6
+requests>=2.31
+tzdata
